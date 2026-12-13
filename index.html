@@ -119,8 +119,15 @@ footer .contact a{display:inline-flex;align-items:center;gap:10px;background:#14
 footer .contact a:hover,footer .cp:hover{transform:translateY(-2px)}
 footer .cp{display:inline-flex;align-items:center;gap:10px;background:#141414;color:#fff;border:0;font:700 17px var(--hf);padding:14px 22px;border-radius:99px;cursor:copy;min-height:48px;transition:transform .2s;overflow-wrap:anywhere}
 footer .cp:focus-visible{outline:3px solid #141414;outline-offset:3px}
-footer form{max-width:640px;margin:clamp(40px,6vw,72px) auto 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;text-align:start}
-footer form h3{grid-column:1/-1;font-size:clamp(26px,3.4vw,36px);margin-bottom:4px}
+footer form{max-width:640px;margin:0 auto;padding-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;text-align:start}
+.ftog{display:inline-flex;align-items:center;gap:10px;margin-top:clamp(36px,5vw,56px);font:700 clamp(20px,2.4vw,26px) var(--hf);color:#fff;background:#141414;border:0;border-radius:99px;min-height:56px;padding:0 30px;cursor:pointer;transition:transform .2s}
+.ftog:hover{transform:translateY(-2px)}
+.ftog:focus-visible{outline:3px solid #141414;outline-offset:3px}
+.ftog span{display:inline-block;transition:transform .35s}
+.ftog[aria-expanded=true] span{transform:rotate(180deg)}
+.fwrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease,opacity .35s;opacity:0}
+.fwrap.open{grid-template-rows:1fr;opacity:1}
+.fin{overflow:hidden;min-height:0}
 footer label{display:grid;gap:4px;font-size:14px;font-weight:500}
 footer label.w{grid-column:1/-1}
 footer input,footer textarea{font:16px/1.4 var(--hf);color:#141414;background:#fff;border:2px solid #141414;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
@@ -262,8 +269,9 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 <footer id="contacte">
   <div class="wrap">
     <div class="big rv">FESTHILARI</div>
+    <button type="button" class="ftog" id="ftog" aria-expanded="false" aria-controls="fwrap">Escriu-nos <span aria-hidden="true">↓</span></button>
+    <div class="fwrap" id="fwrap"><div class="fin">
     <form id="cform" novalidate>
-      <h3>Escriu-nos</h3>
       <label>Nom<input name="nom" id="f-nom" required autocomplete="name"></label>
       <label>Correu electrònic<input type="email" name="email" id="f-email" required autocomplete="email"></label>
       <label class="w">Assumpte<input name="_subject" id="f-subj" value="Contacte des de la web Festhilari"></label>
@@ -272,6 +280,7 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
       <button type="submit" id="f-send">Envia el missatge</button>
       <p id="fmsg" role="status"></p>
     </form>
+    </div></div>
     <div class="contact">
       <button type="button" class="cp" id="cpmail" data-mail="festhilari.oficial@gmail.com" aria-label="Copia el correu festhilari.oficial@gmail.com">✉ <span>festhilari.oficial@gmail.com</span></button>
       <a href="https://www.instagram.com/festhilari/" target="_blank" rel="noopener">
@@ -362,6 +371,9 @@ cp.addEventListener('click',async()=>{
   if(!ok){const r=document.createRange();r.selectNodeContents(cps);const sl=getSelection();sl.removeAllRanges();sl.addRange(r)}
   clearTimeout(cpt);cpt=setTimeout(()=>cps.textContent=mail,1800);
 });
+const ft=document.getElementById('ftog'),fw=document.getElementById('fwrap');
+fw.inert=true;
+ft.addEventListener('click',()=>{const o=fw.classList.toggle('open');ft.setAttribute('aria-expanded',o);fw.inert=!o;if(o)setTimeout(()=>document.getElementById('f-nom').focus({preventScroll:true}),300)});
 }
 </script>
 </body>
