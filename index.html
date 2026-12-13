@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Festhilari Showcase</title>
-<meta name="claude:search" content="Website for the Festhilari Showcase 2026 press kit, a cultural association from Sant Hilari Sacalm running a forest festival and an itinerant club show. Visitors read its history, browse the four showcase editions with posters and photos, and meet the resident artists. Bold orange and black poster style, written in Catalan.">
+<meta name="claude:search" content="Website for the Festhilari Showcase 2026 press kit, a cultural association from Sant Hilari Sacalm running a forest festival and an itinerant club show. Visitors read its history, browse the four showcase editions with posters and photos, and meet the resident artists. Bold orange and black poster style, in Catalan with Spanish and English versions.">
 <meta name="description" content="Festhilari Showcase: el club show itinerant de l'Associació Festhilari. Presskit 2026.">
 <style>
 :root{color-scheme:light dark;--hf:"Helvetica Neue",Helvetica,Arial,sans-serif;--or:#ff741e;--bg:light-dark(#e5e5e5,#121110);--card:light-dark(#f2f2f2,#1c1a19);--ink:light-dark(#141414,#efece8);--mute:light-dark(#555,#aaa39b);--blk:#0d0d0d;--line:light-dark(#141414,#efece8)}
@@ -30,6 +30,13 @@ nav .links a{flex:none;text-decoration:none;font-size:15px;font-weight:500;paddi
 nav .links a:hover,nav .links a.on{background:var(--or);color:#000}
 @media(max-width:640px){nav .wrap{gap:8px}nav .logo{font-size:17px}nav .links a{font-size:14px;padding:10px 9px}}
 
+nav .lang{display:flex;align-items:center;gap:2px;flex:none;color:#bbb}
+nav .lang svg{margin-right:4px}
+nav .lang button{font:500 13px var(--hf);color:#bbb;background:transparent;border:0;border-radius:6px;min-width:32px;min-height:32px;padding:0 6px;cursor:pointer}
+nav .lang button:hover{color:#fff}
+nav .lang button[aria-pressed=true]{color:#000;background:var(--or);font-weight:700}
+nav .lang button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+@media(max-width:640px){nav .lang svg{display:none}nav .lang button{min-width:28px;padding:0 4px;font-size:12px}}
 /* hero */
 .hero{background:var(--or);color:#141414;padding:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(88vh,820px)}
 .hero .txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,7vw,96px) clamp(16px,5vw,64px)}
@@ -158,12 +165,16 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
   <div class="wrap">
     <a class="logo" href="#inici">FESTHILARI</a>
     <div class="links">
-      <a href="#associacio">Associació</a>
+      <a href="#associacio" data-i="n1">Associació</a>
       <a href="#showcase">Showcase</a>
-      <a href="#edicions">Edicions</a>
-      <a href="#visio">Visió</a>
-      <a href="#artistes">Artistes</a>
-      <a href="#contacte">Contacte</a>
+      <a href="#edicions" data-i="n3">Edicions</a>
+      <a href="#visio" data-i="n4">Visió</a>
+      <a href="#artistes" data-i="n5">Artistes</a>
+      <a href="#contacte" data-i="n6">Contacte</a>
+    </div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 2.5 15.2 0 18M12 3c-2.5 2.8-2.5 15.2 0 18"/></svg>
+      <button type="button" data-l="ca" aria-pressed="true">CA</button><button type="button" data-l="es" aria-pressed="false">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button>
     </div>
   </div>
 </nav>
@@ -172,8 +183,8 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
   <div class="txt">
     <h1>FESTHILARI</h1>
     <div class="sub">Showcase</div>
-    <p class="meta">Presskit 2026 · Música, art lliure i cultura independent des de les Guilleries.</p>
-    <a class="cta" href="#edicions">Descobreix les edicions ↓</a>
+    <p class="meta" data-i="hm">Presskit 2026 · Música, art lliure i cultura independent des de les Guilleries.</p>
+    <a class="cta" href="#edicions" data-i="hc">Descobreix les edicions ↓</a>
   </div>
   <figure>
     <img src="img/bosc.webp" alt="Festival Festhilari al bosc de la Font del Parc, amb gent entre els pins" width="1400" height="933" fetchpriority="high">
@@ -184,26 +195,26 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 <section id="associacio">
   <div class="wrap split rv">
     <div>
-      <div class="lbl">Antecedents</div>
-      <h2>L'Associació Festhilari</h2>
+      <div class="lbl" data-i="a0">Antecedents</div>
+      <h2 data-i="a1">L'Associació Festhilari</h2>
     </div>
     <div>
-      <p>L'<strong>Associació Festhilari</strong> és una entitat cultural sense ànim de lucre creada el 2018 per joves de Sant Hilari Sacalm per promoure la música, l'art lliure i la cultura independent a les Guilleries. El seu projecte principal és un festival anual a l'aire lliure a la Font del Parc, definit per un ambient lliure de discriminacions i respectuós amb la natura.</p>
-      <p>La seva oferta inclou música electrònica, sound system dub i reggae, concerts de diversos estils i tallers artístics, impulsant sempre el talent emergent. A més, l'entitat reforça el teixit social del municipi col·laborant estretament amb comerços locals, associacions i l'Ajuntament per dinamitzar el poble amb iniciatives de proximitat.</p>
+      <p data-i="a2">L'<strong>Associació Festhilari</strong> és una entitat cultural sense ànim de lucre creada el 2018 per joves de Sant Hilari Sacalm per promoure la música, l'art lliure i la cultura independent a les Guilleries. El seu projecte principal és un festival anual a l'aire lliure a la Font del Parc, definit per un ambient lliure de discriminacions i respectuós amb la natura.</p>
+      <p data-i="a3">La seva oferta inclou música electrònica, sound system dub i reggae, concerts de diversos estils i tallers artístics, impulsant sempre el talent emergent. A més, l'entitat reforça el teixit social del municipi col·laborant estretament amb comerços locals, associacions i l'Ajuntament per dinamitzar el poble amb iniciatives de proximitat.</p>
     </div>
   </div>
   <div class="wrap">
     <div class="facts rv">
-      <div><b>2018</b><span>Any de fundació de l'associació</span></div>
-      <div><b>2022</b><span>Neix el Festhilari Showcase</span></div>
-      <div><b>4–6 h</b><span>Durada de cada Club Show</span></div>
+      <div><b>2018</b><span data-i="f1">Any de fundació de l'associació</span></div>
+      <div><b>2022</b><span data-i="f2">Neix el Festhilari Showcase</span></div>
+      <div><b>4–6 h</b><span data-i="f3">Durada de cada Club Show</span></div>
     </div>
   </div>
 </section>
 
 <section class="values" aria-label="Valors">
   <div class="wrap rv">
-    <ul>
+    <ul data-i="v">
       <li>Música,</li><li>amistats,</li><li>diversitat,</li><li>art,</li><li>llibertat,</li><li>proximitat</li><li>i respecte</li>
     </ul>
   </div>
@@ -212,21 +223,21 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 <section id="showcase">
   <div class="wrap">
     <div class="head rv">
-      <h2>El Showcase</h2>
+      <h2 data-i="s0">El Showcase</h2>
       <div class="chips">
-        <span class="chip o">Reggae</span><span class="chip o">Dub</span><span class="chip">House</span><span class="chip">Techno</span><span class="chip">Electrònica d'avantguarda</span>
+        <span class="chip o">Reggae</span><span class="chip o">Dub</span><span class="chip">House</span><span class="chip">Techno</span><span class="chip" data-i="s1">Electrònica d'avantguarda</span>
       </div>
     </div>
     <div class="split rv">
       <div>
-        <div class="lbl">Actualitat</div>
-        <p>El <strong>Festhilari Showcase</strong> neix directament de l'evolució i la consolidació del festival. Aquesta proposta va sorgir l'any 2022 fruit de les inquietuds de l'equip organitzador per expandir l'essència del projecte més enllà de la seva cita anual al bosc.</p>
+        <div class="lbl" data-i="s2">Actualitat</div>
+        <p data-i="s3">El <strong>Festhilari Showcase</strong> neix directament de l'evolució i la consolidació del festival. Aquesta proposta va sorgir l'any 2022 fruit de les inquietuds de l'equip organitzador per expandir l'essència del projecte més enllà de la seva cita anual al bosc.</p>
       </div>
       <div>
-        <p>Concebut com un format més reduït i itinerant, el Showcase funciona com un aparador que mostra a petita escala la varietat d'estils musicals, artístics i l'esperit comunitari de l'acte original, apropant el talent emergent i els valors de l'associació a nous espais i públics de manera més directa.</p>
-        <p>El projecte es presenta com un <strong>Club Show de 4 a 6 hores</strong>, caracteritzat per una gran diversitat musical i artística. L'esdeveniment s'emmarca en un entorn lliure de discriminacions, on es fomenta el respecte i la creativitat.</p>
-        <p>La proposta musical inclou un recorregut que va des del <em>reggae</em> i el <em>dub</em> fins al <em>house</em> i <em>techno</em> amb una gran varietat d'estils d'electrònica, amb tocs més foscos i d'avantguarda.</p>
-        <p>La primera i la segona edició es van celebrar a la Jazz Cava de Vic, mentre que les dues següents han tingut lloc a Barcelona i a les comarques gironines.</p>
+        <p data-i="s4">Concebut com un format més reduït i itinerant, el Showcase funciona com un aparador que mostra a petita escala la varietat d'estils musicals, artístics i l'esperit comunitari de l'acte original, apropant el talent emergent i els valors de l'associació a nous espais i públics de manera més directa.</p>
+        <p data-i="s5">El projecte es presenta com un <strong>Club Show de 4 a 6 hores</strong>, caracteritzat per una gran diversitat musical i artística. L'esdeveniment s'emmarca en un entorn lliure de discriminacions, on es fomenta el respecte i la creativitat.</p>
+        <p data-i="s6">La proposta musical inclou un recorregut que va des del <em>reggae</em> i el <em>dub</em> fins al <em>house</em> i <em>techno</em> amb una gran varietat d'estils d'electrònica, amb tocs més foscos i d'avantguarda.</p>
+        <p data-i="s7">La primera i la segona edició es van celebrar a la Jazz Cava de Vic, mentre que les dues següents han tingut lloc a Barcelona i a les comarques gironines.</p>
       </div>
     </div>
   </div>
@@ -234,8 +245,8 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 
 <section class="eds" id="edicions">
   <div class="wrap">
-    <h2 class="rv">Edicions</h2>
-    <p class="intro rv">Les quatre edicions més rellevants del Showcase. Toca un cartell per ampliar-lo.</p>
+    <h2 class="rv" data-i="e0">Edicions</h2>
+    <p class="intro rv" data-i="e1">Les quatre edicions més rellevants del Showcase. Toca un cartell per ampliar-lo.</p>
     <div class="tabs" role="tablist" id="tabs"></div>
     <div id="panes"></div>
   </div>
@@ -244,20 +255,20 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 <section class="vision" id="visio">
   <div class="wrap split rv">
     <div>
-      <div class="lbl">Visió</div>
-      <h2>Créixer sense perdre l'essència</h2>
+      <div class="lbl" data-i="w0">Visió</div>
+      <h2 data-i="w1">Créixer sense perdre l'essència</h2>
     </div>
     <div>
-      <p>A curt termini, l'Associació Festhilari vol continuar fent créixer el festival, generant noves sinergies i consolidant el projecte a través de noves col·laboracions i formats.</p>
-      <p>El Festhilari Showcase és una mostra del projecte i de la nostra capacitat d'adaptar-nos a diferents espais i formats, sense perdre la nostra essència: <strong>el respecte per l'entorn i les persones.</strong></p>
-      <p>En aquest document es recullen les quatre edicions més rellevants del festival, tot i que també se n'han fet d'altres en petit format al poble.</p>
+      <p data-i="w2">A curt termini, l'Associació Festhilari vol continuar fent créixer el festival, generant noves sinergies i consolidant el projecte a través de noves col·laboracions i formats.</p>
+      <p data-i="w3">El Festhilari Showcase és una mostra del projecte i de la nostra capacitat d'adaptar-nos a diferents espais i formats, sense perdre la nostra essència: <strong>el respecte per l'entorn i les persones.</strong></p>
+      <p data-i="w4">En aquest document es recullen les quatre edicions més rellevants del festival, tot i que també se n'han fet d'altres en petit format al poble.</p>
     </div>
   </div>
 </section>
 
 <section class="artists" id="artistes">
   <div class="wrap">
-    <h2 class="rv">Artistes</h2>
+    <h2 class="rv" data-i="r0">Artistes</h2>
     <div class="track" id="track" tabindex="0" aria-label="Artistes"></div>
     <div class="ctrl">
       <button class="nb" id="prev" aria-label="Anterior">←</button>
@@ -269,15 +280,15 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 <footer id="contacte">
   <div class="wrap">
     <div class="big rv">FESTHILARI</div>
-    <button type="button" class="ftog" id="ftog" aria-expanded="false" aria-controls="fwrap">Escriu-nos <span aria-hidden="true">↓</span></button>
+    <button type="button" class="ftog" id="ftog" aria-expanded="false" aria-controls="fwrap" data-i="k0">Escriu-nos <span aria-hidden="true">↓</span></button>
     <div class="fwrap" id="fwrap"><div class="fin">
     <form id="cform" novalidate>
-      <label>Nom<input name="nom" id="f-nom" required autocomplete="name"></label>
-      <label>Correu electrònic<input type="email" name="email" id="f-email" required autocomplete="email"></label>
-      <label class="w">Assumpte<input name="_subject" id="f-subj" value="Contacte des de la web Festhilari"></label>
-      <label class="w">Missatge<textarea name="missatge" id="f-msg" required></textarea></label>
+      <label><span data-i="l1">Nom</span><input name="nom" id="f-nom" required autocomplete="name"></label>
+      <label><span data-i="l2">Correu electrònic</span><input type="email" name="email" id="f-email" required autocomplete="email"></label>
+      <label class="w"><span data-i="l3">Assumpte</span><input name="_subject" id="f-subj" value="Contacte des de la web Festhilari"></label>
+      <label class="w"><span data-i="l4">Missatge</span><textarea name="missatge" id="f-msg" required></textarea></label>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button type="submit" id="f-send">Envia el missatge</button>
+      <button type="submit" id="f-send" data-i="k5">Envia el missatge</button>
       <p id="fmsg" role="status"></p>
     </form>
     </div></div>
@@ -287,7 +298,7 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
         @festhilari</a>
     </div>
-    <div class="base"><span>Presskit 2026</span><span>Associació Festhilari · Sant Hilari Sacalm</span></div>
+    <div class="base"><span>Presskit 2026</span><span data-i="b1">Associació Festhilari · Sant Hilari Sacalm</span></div>
   </div>
 </footer>
 
@@ -296,39 +307,71 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 <script>
 {
 document.documentElement.classList.add("js");
-const eds=[
- {n:'1&2',name:'Jazz Cava',city:'Vic',tab:'N.1 & 2 · Vic',
-  txt:'La primera i la segona edició es van celebrar a la Jazz Cava de Vic. El 19 de març de 2022 el Cava Club va acollir el Festhilari Showcase amb Lvstra, Khoré, Gigi i Sanju Amantis, i el 4 de març es va celebrar el primer aniversari amb Vil·mite (live), Hell N, Khoré i Lvstra.',
-  img:[['cava-1','Cartell Cava Club × Festhilari Showcase, 19 de març de 2022'],['cava-2','Cartell 1r aniversari Cava Club, 4 de març']]},
- {n:'3',name:'Bus Terraza',city:'Barcelona',tab:'N.3 · Barcelona',
-  txt:'Festhilari to [BCN]: divendres 29 de setembre, de 17 a 23 h, a Bus Terraza (Parc del Fòrum). Line up: Sol, Hell N, Gigi, Khoré, Vil·mite (live) i Lvstra.',
-  img:[['bus-terraza-poster','Cartell Festhilari Showcase a Bus Terraza, Barcelona'],['bus-terraza-foto','Equip i artistes del Showcase a Bus Terraza']]},
- {n:'4',name:'Sacre Bar',city:'Girona',tab:'N.4 · Girona',
-  txt:'El 14 de setembre de 2024, de 18 a 00 h, el Showcase va arribar al Sacre Bar de Girona amb Alexander Lvst, Sol, Hell N, Cora, Sanju i Gigi.',
-  img:[['sacre-poster','Cartell Festhilari Showcase al Sacre Bar, Girona, 14.09.24']]}
-];
-const arts=[
- {name:'Gigi & Sanjone',tag:'Fundadors · House / Reggae & dub',img:'gigi-sanjone',
-  p:['Gigi i Sanjone són dos dels pilars fonamentals del Showcase i de l’Associació Festhilari. Com a fundadors del projecte, aporten dues visions musicals que es complementen a la perfecció.','Sanjone ens porta una selecció de reggae i dub, i també forma part d’Amantis Sound System, des d’on impulsen la cultura del sound system arreu del país.','Gigi, amb una selecció de house tant en digital com en vinil, ofereix sessions enèrgiques i plenes d’influències musicals diverses.']},
- {name:'Hell N',tag:'Dark wave · Synthwave · Techno · EBM',img:'hell-n',
-  p:['Hell N és una DJ gaditana establerta a Barcelona. Iniciada en l’escena electrònica sevillana, el seu projecte personal neix a la ciutat comtal. Durant els darrers anys ha estat en contacte amb l’escena underground, alimentant la seva proposta musical amb influències de dark wave, synthwave, techno i EBM.']},
- {name:'Lastra',tag:'Sense fórmules fixes',img:'lastra',
-  p:['Lastra és un apassionat de la música que, sota aquest aka, busca mostrar-se tal com és. Sense lligams ni fórmules fixes, explora les sonoritats que l’apassionen en cada moment concret, convertint cada sessió en un reflex genuí del seu viatge interior.']},
- {name:'Cora',tag:'Techno hipnòtic · abans Khoré',img:'cora',
-  p:['Apassionada de l’escena, Cora (abans Khoré) reapareix de tant en tant rere els plats per experimentar amb sons que, tot i evolucionar cap a diferents subgèneres del techno, sempre mantenen l’essència hipnòtica que l’ha acompanyat en les seves incursions a la cabina. Sense xarxes actives, prefereix compartir el vincle amb la música directament sobre la pista.']}
-];
-
-const tabs=document.getElementById('tabs'),panes=document.getElementById('panes');
-tabs.innerHTML=eds.map((e,i)=>`<button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${i==0}" tabindex="${i?-1:0}">${e.tab}</button>`).join('');
-panes.innerHTML=eds.map((e,i)=>`<div class="ed" role="tabpanel" id="p${i}" aria-labelledby="t${i}" ${i?'hidden':''}>
- <div class="info"><div class="n">N.${e.n}</div><h3>${e.name}</h3><div class="city">${e.city}</div><p>${e.txt}</p></div>
- <div class="pics">${e.img.map(([s,a])=>`<img src="img/${s}.webp" alt="${a}" loading="lazy">`).join('')}</div></div>`).join('');
-const bts=[...tabs.children];
-function sel(i){bts.forEach((b,j)=>{b.setAttribute('aria-selected',i==j);b.tabIndex=i==j?0:-1;const p=document.getElementById('p'+j);p.hidden=i!=j;p.classList.toggle('in',i==j)})}
-bts.forEach((b,i)=>{b.onclick=()=>sel(i);b.onkeydown=e=>{const d=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(d){const k=(i+d+bts.length)%bts.length;sel(k);bts[k].focus()}}});
-
-const track=document.getElementById('track');
-track.innerHTML=arts.map(a=>`<article class="art"><div class="ph"><img src="img/${a.img}.webp" alt="${a.name}" loading="lazy"></div><div class="bd"><h3>${a.name}</h3><div class="tag">${a.tag}</div>${a.p.map(x=>`<p>${x}</p>`).join('')}</div></article>`).join('');
+const E={ca:{},es:{"n1": "Asociación", "n3": "Ediciones", "n4": "Visión", "n5": "Artistas", "n6": "Contacto", "hm": "Presskit 2026 · Música, arte libre y cultura independiente desde las Guilleries.", "hc": "Descubre las ediciones ↓", "a0": "Antecedentes", "a1": "La Asociación Festhilari", "a2": "La <strong>Asociación Festhilari</strong> es una entidad cultural sin ánimo de lucro creada en 2018 por jóvenes de Sant Hilari Sacalm para promover la música, el arte libre y la cultura independiente en las Guilleries. Su proyecto principal es un festival anual al aire libre en la Font del Parc, definido por un ambiente libre de discriminaciones y respetuoso con la naturaleza.", "a3": "Su propuesta incluye música electrónica, sound system dub y reggae, conciertos de diversos estilos y talleres artísticos, impulsando siempre el talento emergente. Además, la entidad refuerza el tejido social del municipio colaborando estrechamente con comercios locales, asociaciones y el Ayuntamiento para dinamizar el pueblo con iniciativas de proximidad.", "f1": "Año de fundación de la asociación", "f2": "Nace el Festhilari Showcase", "f3": "Duración de cada Club Show", "v": "<li>Música,</li><li>amistades,</li><li>diversidad,</li><li>arte,</li><li>libertad,</li><li>proximidad</li><li>y respeto</li>", "s0": "El Showcase", "s1": "Electrónica de vanguardia", "s2": "Actualidad", "s3": "El <strong>Festhilari Showcase</strong> nace directamente de la evolución y la consolidación del festival. Esta propuesta surgió en 2022 a raíz de las inquietudes del equipo organizador por expandir la esencia del proyecto más allá de su cita anual en el bosque.", "s4": "Concebido como un formato más reducido e itinerante, el Showcase funciona como un escaparate que muestra a pequeña escala la variedad de estilos musicales y artísticos y el espíritu comunitario del evento original, acercando el talento emergente y los valores de la asociación a nuevos espacios y públicos de forma más directa.", "s5": "El proyecto se presenta como un <strong>Club Show de 4 a 6 horas</strong>, caracterizado por una gran diversidad musical y artística. El evento se enmarca en un entorno libre de discriminaciones, donde se fomentan el respeto y la creatividad.", "s6": "La propuesta musical incluye un recorrido que va del <em>reggae</em> y el <em>dub</em> al <em>house</em> y el <em>techno</em>, con una gran variedad de estilos electrónicos, con toques más oscuros y de vanguardia.", "s7": "La primera y la segunda edición se celebraron en la Jazz Cava de Vic, mientras que las dos siguientes han tenido lugar en Barcelona y en las comarcas de Girona.", "e0": "Ediciones", "e1": "Las cuatro ediciones más relevantes del Showcase. Toca un cartel para ampliarlo.", "w0": "Visión", "w1": "Crecer sin perder la esencia", "w2": "A corto plazo, la Asociación Festhilari quiere seguir haciendo crecer el festival, generando nuevas sinergias y consolidando el proyecto a través de nuevas colaboraciones y formatos.", "w3": "El Festhilari Showcase es una muestra del proyecto y de nuestra capacidad de adaptarnos a distintos espacios y formatos sin perder nuestra esencia: <strong>el respeto por el entorno y las personas.</strong>", "w4": "Aquí se recogen las cuatro ediciones más relevantes del festival, aunque también se han hecho otras en pequeño formato en el pueblo.", "r0": "Artistas", "k0": "Escríbenos <span aria-hidden=\"true\">↓</span>", "k5": "Enviar mensaje", "b1": "Asociación Festhilari · Sant Hilari Sacalm", "l1": "Nombre", "l2": "Correo electrónico", "l3": "Asunto", "l4": "Mensaje"},en:{"n1": "Association", "n3": "Editions", "n4": "Vision", "n5": "Artists", "n6": "Contact", "hm": "Presskit 2026 · Music, free art and independent culture from Les Guilleries.", "hc": "Discover the editions ↓", "a0": "Background", "a1": "The Festhilari Association", "a2": "The <strong>Festhilari Association</strong> is a non-profit cultural organisation founded in 2018 by young people from Sant Hilari Sacalm to promote music, free art and independent culture in Les Guilleries. Its main project is an annual open-air festival at the Font del Parc, defined by a discrimination-free atmosphere that respects nature.", "a3": "Its programme includes electronic music, dub and reggae sound systems, concerts of many styles and art workshops, always championing emerging talent. The association also strengthens the town’s social fabric, working closely with local shops, associations and the Town Council to bring the village to life with local initiatives.", "f1": "Year the association was founded", "f2": "Festhilari Showcase is born", "f3": "Length of each Club Show", "v": "<li>Music,</li><li>friendship,</li><li>diversity,</li><li>art,</li><li>freedom,</li><li>closeness</li><li>and respect</li>", "s0": "The Showcase", "s1": "Avant-garde electronica", "s2": "Today", "s3": "The <strong>Festhilari Showcase</strong> grew directly out of the festival’s evolution and consolidation. It began in 2022, driven by the organising team’s wish to take the spirit of the project beyond its yearly gathering in the forest.", "s4": "Conceived as a smaller, travelling format, the Showcase works as a window that shows, on a small scale, the variety of musical and artistic styles and the community spirit of the original event, bringing emerging talent and the association’s values to new venues and audiences more directly.", "s5": "The project takes the form of a <strong>4 to 6-hour Club Show</strong>, marked by great musical and artistic diversity. It takes place in a discrimination-free environment that encourages respect and creativity.", "s6": "The music runs from <em>reggae</em> and <em>dub</em> to <em>house</em> and <em>techno</em>, across a wide range of electronic styles with darker, avant-garde touches.", "s7": "The first and second editions were held at the Jazz Cava in Vic, while the next two took place in Barcelona and the Girona area.", "e0": "Editions", "e1": "The four most notable Showcase editions. Tap a poster to enlarge it.", "w0": "Vision", "w1": "Growing without losing our essence", "w2": "In the short term, the Festhilari Association wants to keep growing the festival, creating new synergies and consolidating the project through new collaborations and formats.", "w3": "The Festhilari Showcase is a sample of the project and of our ability to adapt to different venues and formats without losing our essence: <strong>respect for the environment and for people.</strong>", "w4": "These are the four most notable editions of the festival, although others have also been held in a smaller format in the village.", "r0": "Artists", "k0": "Write to us <span aria-hidden=\"true\">↓</span>", "k5": "Send message", "b1": "Festhilari Association · Sant Hilari Sacalm", "l1": "Name", "l2": "Email", "l3": "Subject", "l4": "Message"}};
+const M={
+ ca:{tab:['N.1 & 2 · Vic','N.3 · Barcelona','N.4 · Girona'],fill:'Omple el nom, un correu vàlid i el missatge.',sending:'Enviant…',ok:'Gràcies! Hem rebut el teu missatge i et respondrem aviat.',err:"No s'ha pogut enviar. Escriu-nos directament a festhilari.oficial@gmail.com.",copied:'Copiat!',subj:'Contacte des de la web Festhilari',copyl:'Copia el correu festhilari.oficial@gmail.com',prev:'Anterior',next:'Següent',lb:'Imatge ampliada',alt:'Festival Festhilari al bosc de la Font del Parc, amb gent entre els pins',
+  eds:[{t:'La primera i la segona edició es van celebrar a la Jazz Cava de Vic. El 19 de març de 2022 el Cava Club va acollir el Festhilari Showcase amb Lvstra, Khoré, Gigi i Sanju Amantis, i el 4 de març es va celebrar el primer aniversari amb Vil·mite (live), Hell N, Khoré i Lvstra.',a:['Cartell Cava Club × Festhilari Showcase, 19 de març de 2022','Cartell 1r aniversari Cava Club, 4 de març']},
+       {t:'Festhilari to [BCN]: divendres 29 de setembre, de 17 a 23 h, a Bus Terraza (Parc del Fòrum). Line up: Sol, Hell N, Gigi, Khoré, Vil·mite (live) i Lvstra.',a:['Cartell Festhilari Showcase a Bus Terraza, Barcelona','Equip i artistes del Showcase a Bus Terraza']},
+       {t:'El 14 de setembre de 2024, de 18 a 00 h, el Showcase va arribar al Sacre Bar de Girona amb Alexander Lvst, Sol, Hell N, Cora, Sanju i Gigi.',a:['Cartell Festhilari Showcase al Sacre Bar, Girona, 14.09.24']}],
+  arts:[{tag:'Fundadors · House / Reggae & dub',p:['Gigi i Sanjone són dos dels pilars fonamentals del Showcase i de l’Associació Festhilari. Com a fundadors del projecte, aporten dues visions musicals que es complementen a la perfecció.','Sanjone ens porta una selecció de reggae i dub, i també forma part d’Amantis Sound System, des d’on impulsen la cultura del sound system arreu del país.','Gigi, amb una selecció de house tant en digital com en vinil, ofereix sessions enèrgiques i plenes d’influències musicals diverses.']},
+   {tag:'Dark wave · Synthwave · Techno · EBM',p:['Hell N és una DJ gaditana establerta a Barcelona. Iniciada en l’escena electrònica sevillana, el seu projecte personal neix a la ciutat comtal. Durant els darrers anys ha estat en contacte amb l’escena underground, alimentant la seva proposta musical amb influències de dark wave, synthwave, techno i EBM.']},
+   {tag:'Sense fórmules fixes',p:['Lastra és un apassionat de la música que, sota aquest aka, busca mostrar-se tal com és. Sense lligams ni fórmules fixes, explora les sonoritats que l’apassionen en cada moment concret, convertint cada sessió en un reflex genuí del seu viatge interior.']},
+   {tag:'Techno hipnòtic · abans Khoré',p:['Apassionada de l’escena, Cora (abans Khoré) reapareix de tant en tant rere els plats per experimentar amb sons que, tot i evolucionar cap a diferents subgèneres del techno, sempre mantenen l’essència hipnòtica que l’ha acompanyat en les seves incursions a la cabina. Sense xarxes actives, prefereix compartir el vincle amb la música directament sobre la pista.']}]},
+ es:{tab:['N.1 y 2 · Vic','N.3 · Barcelona','N.4 · Girona'],fill:'Rellena el nombre, un correo válido y el mensaje.',sending:'Enviando…',ok:'¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.',err:'No se ha podido enviar. Escríbenos directamente a festhilari.oficial@gmail.com.',copied:'¡Copiado!',subj:'Contacto desde la web Festhilari',copyl:'Copiar el correo festhilari.oficial@gmail.com',prev:'Anterior',next:'Siguiente',lb:'Imagen ampliada',alt:'Festival Festhilari en el bosque de la Font del Parc, con gente entre los pinos',
+  eds:[{t:'La primera y la segunda edición se celebraron en la Jazz Cava de Vic. El 19 de marzo de 2022 el Cava Club acogió el Festhilari Showcase con Lvstra, Khoré, Gigi y Sanju Amantis, y el 4 de marzo se celebró el primer aniversario con Vil·mite (live), Hell N, Khoré y Lvstra.',a:['Cartel Cava Club × Festhilari Showcase, 19 de marzo de 2022','Cartel 1.er aniversario Cava Club, 4 de marzo']},
+       {t:'Festhilari to [BCN]: viernes 29 de septiembre, de 17 a 23 h, en Bus Terraza (Parc del Fòrum). Line up: Sol, Hell N, Gigi, Khoré, Vil·mite (live) y Lvstra.',a:['Cartel Festhilari Showcase en Bus Terraza, Barcelona','Equipo y artistas del Showcase en Bus Terraza']},
+       {t:'El 14 de septiembre de 2024, de 18 a 00 h, el Showcase llegó al Sacre Bar de Girona con Alexander Lvst, Sol, Hell N, Cora, Sanju y Gigi.',a:['Cartel Festhilari Showcase en el Sacre Bar, Girona, 14.09.24']}],
+  arts:[{tag:'Fundadores · House / Reggae & dub',p:['Gigi y Sanjone son dos de los pilares fundamentales del Showcase y de la Asociación Festhilari. Como fundadores del proyecto, aportan dos visiones musicales que se complementan a la perfección.','Sanjone nos trae una selección de reggae y dub, y además forma parte de Amantis Sound System, desde donde impulsan la cultura del sound system por todo el país.','Gigi, con una selección de house tanto en digital como en vinilo, ofrece sesiones enérgicas y llenas de influencias musicales diversas.']},
+   {tag:'Dark wave · Synthwave · Techno · EBM',p:['Hell N es una DJ gaditana afincada en Barcelona. Iniciada en la escena electrónica sevillana, su proyecto personal nace en la Ciudad Condal. En los últimos años ha estado en contacto con la escena underground, nutriendo su propuesta musical con influencias de dark wave, synthwave, techno y EBM.']},
+   {tag:'Sin fórmulas fijas',p:['Lastra es un apasionado de la música que, bajo este aka, busca mostrarse tal como es. Sin ataduras ni fórmulas fijas, explora las sonoridades que le apasionan en cada momento, convirtiendo cada sesión en un reflejo genuino de su viaje interior.']},
+   {tag:'Techno hipnótico · antes Khoré',p:['Apasionada de la escena, Cora (antes Khoré) reaparece de vez en cuando tras los platos para experimentar con sonidos que, aunque evolucionan hacia distintos subgéneros del techno, siempre mantienen la esencia hipnótica que la ha acompañado en sus incursiones en la cabina. Sin redes activas, prefiere compartir el vínculo con la música directamente en la pista.']}]},
+ en:{tab:['No.1 & 2 · Vic','No.3 · Barcelona','No.4 · Girona'],fill:'Please fill in your name, a valid email and your message.',sending:'Sending…',ok:'Thank you! We have received your message and will reply soon.',err:'The message could not be sent. Please write to us at festhilari.oficial@gmail.com.',copied:'Copied!',subj:'Contact from the Festhilari website',copyl:'Copy the email festhilari.oficial@gmail.com',prev:'Previous',next:'Next',lb:'Enlarged image',alt:'Festhilari festival in the Font del Parc forest, with people among the pines',
+  eds:[{t:'The first and second editions were held at the Jazz Cava in Vic. On 19 March 2022 Cava Club hosted the Festhilari Showcase with Lvstra, Khoré, Gigi and Sanju Amantis, and on 4 March the first anniversary was celebrated with Vil·mite (live), Hell N, Khoré and Lvstra.',a:['Cava Club × Festhilari Showcase poster, 19 March 2022','Cava Club 1st anniversary poster, 4 March']},
+       {t:'Festhilari to [BCN]: Friday 29 September, 5 to 11 pm, at Bus Terraza (Parc del Fòrum). Line-up: Sol, Hell N, Gigi, Khoré, Vil·mite (live) and Lvstra.',a:['Festhilari Showcase poster at Bus Terraza, Barcelona','Showcase team and artists at Bus Terraza']},
+       {t:'On 14 September 2024, from 6 pm to midnight, the Showcase reached Sacre Bar in Girona with Alexander Lvst, Sol, Hell N, Cora, Sanju and Gigi.',a:['Festhilari Showcase poster at Sacre Bar, Girona, 14.09.24']}],
+  arts:[{tag:'Founders · House / Reggae & dub',p:['Gigi and Sanjone are two of the cornerstones of the Showcase and of the Festhilari Association. As the project’s founders, they bring two musical visions that complement each other perfectly.','Sanjone brings a selection of reggae and dub, and is also part of Amantis Sound System, which promotes sound system culture across the country.','Gigi, with a house selection on both digital and vinyl, delivers energetic sets full of diverse musical influences.']},
+   {tag:'Dark wave · Synthwave · Techno · EBM',p:['Hell N is a DJ from Cádiz based in Barcelona. She started out in Seville’s electronic scene, and her personal project was born in Barcelona. In recent years she has been close to the underground scene, feeding her sound with influences from dark wave, synthwave, techno and EBM.']},
+   {tag:'No fixed formulas',p:['Lastra is a music lover who, under this aka, seeks to show himself as he is. With no ties or fixed formulas, he explores whatever sounds move him at each moment, turning every set into a genuine reflection of his inner journey.']},
+   {tag:'Hypnotic techno · formerly Khoré',p:['Passionate about the scene, Cora (formerly Khoré) reappears behind the decks from time to time to experiment with sounds that, while evolving through different techno subgenres, always keep the hypnotic essence that has marked her time in the booth. With no active social media, she prefers to share her bond with music directly on the dance floor.']}]}
+};
+const eds=[{n:'1&2',name:'Jazz Cava',city:'Vic',img:['cava-1','cava-2']},{n:'3',name:'Bus Terraza',city:'Barcelona',img:['bus-terraza-poster','bus-terraza-foto']},{n:'4',name:'Sacre Bar',city:'Girona',img:['sacre-poster']}];
+const arts=[{name:'Gigi & Sanjone',img:'gigi-sanjone'},{name:'Hell N',img:'hell-n'},{name:'Lastra',img:'lastra'},{name:'Cora',img:'cora'}];
+let L='ca';
+const tabs=document.getElementById('tabs'),panes=document.getElementById('panes'),track=document.getElementById('track');
+let cur=0,bts=[];
+function sel(i){cur=i;bts.forEach((b,j)=>{b.setAttribute('aria-selected',i==j);b.tabIndex=i==j?0:-1;const p=document.getElementById('p'+j);p.hidden=i!=j;p.classList.toggle('in',i==j)})}
+function render(){
+ const m=M[L];
+ tabs.innerHTML=eds.map((e,i)=>`<button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${i==cur}" tabindex="${i==cur?0:-1}">${m.tab[i]}</button>`).join('');
+ panes.innerHTML=eds.map((e,i)=>`<div class="ed" role="tabpanel" id="p${i}" aria-labelledby="t${i}" ${i!=cur?'hidden':''}>
+ <div class="info"><div class="n">${L=='en'?'No.':'N.'}${e.n}</div><h3>${e.name}</h3><div class="city">${e.city}</div><p>${m.eds[i].t}</p></div>
+ <div class="pics">${e.img.map((s,k)=>`<img src="img/${s}.webp" alt="${m.eds[i].a[k]}" loading="lazy">`).join('')}</div></div>`).join('');
+ bts=[...tabs.children];
+ bts.forEach((b,i)=>{b.onclick=()=>sel(i);b.onkeydown=e=>{const d=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(d){const k=(i+d+bts.length)%bts.length;sel(k);bts[k].focus()}}});
+ track.innerHTML=arts.map((a,i)=>`<article class="art"><div class="ph"><img src="img/${a.img}.webp" alt="${a.name}" loading="lazy"></div><div class="bd"><h3>${a.name}</h3><div class="tag">${m.arts[i].tag}</div>${m.arts[i].p.map(x=>`<p>${x}</p>`).join('')}</div></article>`).join('');
+}
+const I=[...document.querySelectorAll('[data-i]')];
+I.forEach(el=>E.ca[el.dataset.i]=el.innerHTML);
+function setLang(l){
+ if(!M[l])l='ca';L=l;
+ document.documentElement.lang=l;
+ I.forEach(el=>{const v=E[l][el.dataset.i];if(v!=null)el.innerHTML=v});
+ const m=M[l];
+ document.querySelector('.hero img').alt=m.alt;
+ document.getElementById('prev').setAttribute('aria-label',m.prev);
+ document.getElementById('next').setAttribute('aria-label',m.next);
+ document.getElementById('lb').setAttribute('aria-label',m.lb);
+ document.getElementById('cpmail').setAttribute('aria-label',m.copyl);
+ const sj=document.getElementById('f-subj');if(!sj.dataset.edited)sj.value=m.subj;
+ document.getElementById('fmsg').textContent='';
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
+ render();
+ try{localStorage.setItem('fh-lang',l)}catch(_){}
+}
+document.getElementById('f-subj').addEventListener('input',e=>e.target.dataset.edited=1);
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let sv=null;try{sv=localStorage.getItem('fh-lang')}catch(_){}
+setLang(sv||'ca');
 const step=d=>{const c=track.children[0];track.scrollBy({left:d*(c.offsetWidth+18),behavior:'smooth'})};
 document.getElementById('prev').onclick=()=>step(-1);
 document.getElementById('next').onclick=()=>step(1);
@@ -348,17 +391,17 @@ navl.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)so.
 const cf=document.getElementById('cform'),fm=document.getElementById('fmsg'),fb=document.getElementById('f-send');
 cf.addEventListener('submit',async e=>{
   e.preventDefault();
-  if(!cf.checkValidity()){fm.textContent='Omple el nom, un correu vàlid i el missatge.';return}
+  if(!cf.checkValidity()){fm.textContent=M[L].fill;return}
   const d=Object.fromEntries(new FormData(cf));
   if(d._honey)return;
   d._template='table';d._captcha='false';d._replyto=d.email;
-  fb.disabled=true;fm.textContent='Enviant…';
+  fb.disabled=true;fm.textContent=M[L].sending;
   try{
     const r=await fetch('https://formsubmit.co/ajax/festhilari.oficial@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
     const j=await r.json().catch(()=>({}));
     if(!r.ok||j.success==='false'||j.success===false)throw 0;
-    cf.reset();fm.textContent='Gràcies! Hem rebut el teu missatge i et respondrem aviat.';
-  }catch(_){fm.textContent='No s\'ha pogut enviar. Escriu-nos directament a festhilari.oficial@gmail.com.'}
+    cf.reset();document.getElementById('f-subj').value=M[L].subj;delete document.getElementById('f-subj').dataset.edited;fm.textContent=M[L].ok;
+  }catch(_){fm.textContent=M[L].err}
   fb.disabled=false;
 });
 const cp=document.getElementById('cpmail'),cps=cp.querySelector('span'),mail=cp.dataset.mail;let cpt;
@@ -367,7 +410,7 @@ cp.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(mail);ok=true}catch(_){
     try{const t=document.createElement('textarea');t.value=mail;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(_){}
   }
-  cps.textContent=ok?'Copiat!':mail;
+  cps.textContent=ok?M[L].copied:mail;
   if(!ok){const r=document.createRange();r.selectNodeContents(cps);const sl=getSelection();sl.removeAllRanges();sl.addRange(r)}
   clearTimeout(cpt);cpt=setTimeout(()=>cps.textContent=mail,1800);
 });
