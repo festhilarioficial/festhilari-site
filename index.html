@@ -117,6 +117,19 @@ footer .big{font-size:clamp(56px,12vw,170px);font-weight:700;letter-spacing:-.04
 footer .contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:36px 0 64px}
 footer .contact a{display:inline-flex;align-items:center;gap:10px;background:#141414;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:99px;transition:transform .2s;overflow-wrap:anywhere}
 footer .contact a:hover{transform:translateY(-2px)}
+footer form{max-width:640px;margin:clamp(40px,6vw,72px) auto 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;text-align:start}
+footer form h3{grid-column:1/-1;font-size:clamp(26px,3.4vw,36px);margin-bottom:4px}
+footer label{display:grid;gap:4px;font-size:14px;font-weight:500}
+footer label.w{grid-column:1/-1}
+footer input,footer textarea{font:16px/1.4 var(--hf);color:#141414;background:#fff;border:2px solid #141414;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+footer textarea{min-height:140px;resize:vertical}
+footer input:focus-visible,footer textarea:focus-visible{outline:3px solid #141414;outline-offset:2px}
+footer form button{grid-column:1/-1;justify-self:start;font:700 16px var(--hf);background:#141414;color:#fff;border:0;border-radius:99px;min-height:48px;padding:0 28px;cursor:pointer;transition:transform .2s}
+footer form button:hover{transform:translateY(-2px)}
+footer form button:disabled{opacity:.6;cursor:wait}
+#fmsg{grid-column:1/-1;font-weight:500;margin:0;min-height:1.6em}
+.hp{position:absolute;left:-9999px}
+@media(max-width:560px){footer form{grid-template-columns:1fr}}
 footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;font-weight:500;border-top:2px solid #141414;padding-top:18px}
 
 /* lightbox */
@@ -247,6 +260,16 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;f
 <footer id="contacte">
   <div class="wrap">
     <div class="big rv">FESTHILARI</div>
+    <form id="cform" novalidate>
+      <h3>Escriu-nos</h3>
+      <label>Nom<input name="nom" id="f-nom" required autocomplete="name"></label>
+      <label>Correu electrònic<input type="email" name="email" id="f-email" required autocomplete="email"></label>
+      <label class="w">Assumpte<input name="_subject" id="f-subj" value="Contacte des de la web Festhilari"></label>
+      <label class="w">Missatge<textarea name="missatge" id="f-msg" required></textarea></label>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" id="f-send">Envia el missatge</button>
+      <p id="fmsg" role="status"></p>
+    </form>
     <div class="contact">
       <a href="mailto:festhilari.oficial@gmail.com">✉ festhilari.oficial@gmail.com</a>
       <a href="https://www.instagram.com/festhilari/" target="_blank" rel="noopener">
@@ -311,6 +334,22 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const navl=[...document.querySelectorAll('nav .links a')];
 const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)navl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
 navl.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)so.observe(s)});
+const cf=document.getElementById('cform'),fm=document.getElementById('fmsg'),fb=document.getElementById('f-send');
+cf.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!cf.checkValidity()){fm.textContent='Omple el nom, un correu vàlid i el missatge.';return}
+  const d=Object.fromEntries(new FormData(cf));
+  if(d._honey)return;
+  d._template='table';d._captcha='false';d._replyto=d.email;
+  fb.disabled=true;fm.textContent='Enviant…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/festhilari.oficial@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||j.success==='false'||j.success===false)throw 0;
+    cf.reset();fm.textContent='Gràcies! Hem rebut el teu missatge i et respondrem aviat.';
+  }catch(_){fm.textContent='No s\'ha pogut enviar. Escriu-nos directament a festhilari.oficial@gmail.com.'}
+  fb.disabled=false;
+});
 }
 </script>
 </body>
