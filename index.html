@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festhilari Showcase</title>
+<meta name="claude:search" content="Website for the Festhilari Showcase 2026 press kit, a cultural association from Sant Hilari Sacalm running a forest festival and an itinerant club show. Visitors read its history, browse the four showcase editions with posters and photos, and meet the resident artists. Bold orange and black poster style, written in Catalan.">
+<meta name="description" content="Festhilari Showcase: el club show itinerant de l'Associació Festhilari. Presskit 2026.">
+<style>
+:root{color-scheme:light dark;--hf:"Helvetica Neue",Helvetica,Arial,sans-serif;--or:#ff741e;--bg:light-dark(#e5e5e5,#121110);--card:light-dark(#f2f2f2,#1c1a19);--ink:light-dark(#141414,#efece8);--mute:light-dark(#555,#aaa39b);--blk:#0d0d0d;--line:light-dark(#141414,#efece8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--hf);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:700;line-height:1.02;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(34px,6vw,64px)}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,10vw,120px) 0}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--blk);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
+nav .logo{font-weight:700;font-size:20px;text-decoration:none;letter-spacing:-.02em;margin-right:auto;flex:none}
+nav .logo span{color:var(--or)}
+nav .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:99px;transition:background .2s,color .2s}
+nav .links a:hover,nav .links a.on{background:var(--or);color:#000}
+@media(max-width:640px){nav .wrap{gap:8px}nav .logo{font-size:17px}nav .links a{font-size:14px;padding:10px 9px}}
+
+/* hero */
+.hero{background:var(--or);color:#141414;padding:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(88vh,820px)}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,7vw,96px) clamp(16px,5vw,64px)}
+.hero h1{font-size:clamp(44px,6.6vw,116px);letter-spacing:-.04em}
+.hero .sub{font-size:clamp(30px,4.4vw,58px);font-weight:500;margin-top:.15em;line-height:1}
+.hero .meta{margin-top:clamp(28px,5vw,56px);font-size:16px;font-weight:500;max-width:34ch}
+.hero .cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:#141414;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:99px;align-self:flex-start;transition:transform .2s}
+.hero .cta:hover{transform:translateY(-2px)}
+.hero figure{margin:0;position:relative;overflow:hidden}
+.hero figure img{width:100%;height:100%;object-fit:cover}
+.hero figure figcaption{position:absolute;left:16px;bottom:14px;color:#fff;font-size:13px;font-weight:500;text-shadow:0 1px 6px #0008}
+@media(max-width:800px){.hero{grid-template-columns:1fr;min-height:0}.hero figure{height:min(56vh,440px);min-height:280px}.hero h1{font-size:clamp(44px,14vw,96px)}}
+
+/* about */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,6vw,88px);align-items:start}
+.split .lbl{font-size:15px;font-weight:500;color:var(--or);margin-bottom:14px}
+.split p{font-size:clamp(17px,1.6vw,20px)}
+@media(max-width:800px){.split{grid-template-columns:1fr}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:clamp(40px,6vw,72px);border-top:3px solid var(--line)}
+.facts div{padding:18px 0 0}
+.facts b{display:block;font-size:clamp(34px,5vw,60px);font-weight:700;line-height:1;color:var(--or)}
+.facts span{font-size:15px;color:var(--mute)}
+@media(max-width:560px){.facts{grid-template-columns:1fr 1fr}}
+
+/* values */
+.values{background:var(--blk);color:#fff;text-align:center;padding:clamp(72px,12vw,150px) 0}
+.values ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.1em .45em;font-size:clamp(34px,7vw,92px);font-weight:700;line-height:1.05;letter-spacing:-.03em}
+.values li{transition:color .25s}
+.values li:hover{color:var(--or)}
+.values li:nth-child(odd){color:var(--or)}
+.values li:nth-child(odd):hover{color:#fff}
+.values small{display:block;margin-top:32px;font-size:15px;color:#aaa}
+
+/* showcase */
+#showcase .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15px;font-weight:700}
+.chip.o{background:var(--or);border-color:var(--or);color:#141414}
+
+/* editions */
+.eds{background:var(--blk);color:#fff}
+.eds h2{margin-bottom:12px}
+.eds .intro{color:#bbb;margin-bottom:36px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;color:#fff;background:transparent;border:2px solid #444;border-radius:99px;min-height:44px;padding:0 18px;cursor:pointer;transition:all .2s}
+.tabs button:hover{border-color:var(--or)}
+.tabs button[aria-selected=true]{background:var(--or);border-color:var(--or);color:#000}
+.tabs button:focus-visible,.nb:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,64px);align-items:center}
+.ed .info .n{font-size:clamp(64px,7.5vw,120px);font-weight:700;line-height:.85;color:var(--or);letter-spacing:-.05em}
+.ed .info h3{font-size:clamp(28px,4vw,44px);margin:18px 0 6px}
+.ed .info .city{font-size:18px;font-weight:500;color:#bbb;margin-bottom:18px}
+.ed .info p{color:#ddd}
+.ed .pics{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px;align-items:center}
+.ed .pics img{width:100%;max-height:72vh;object-fit:contain;border-radius:4px;cursor:zoom-in;transition:transform .3s}
+.ed .pics img:hover{transform:scale(1.02)}
+.ed[hidden]{display:none}
+.ed.in{animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:800px){.ed{grid-template-columns:1fr}.ed .pics{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:1fr 1fr}.ed .pics img:only-child{grid-column:1/-1}}
+
+/* vision */
+.vision{background:var(--or);color:#141414}
+.vision .split .lbl{color:#141414}
+.vision p strong{font-weight:700}
+
+/* artists */
+.artists h2{margin-bottom:40px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin}
+.art{flex:0 0 min(84vw,380px);scroll-snap-align:start;background:var(--card);display:flex;flex-direction:column}
+.art .ph{aspect-ratio:4/5;overflow:hidden;background:#000}
+.art .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.art:hover .ph img{transform:scale(1.04)}
+.art .bd{padding:20px 22px 24px}
+.art h3{font-size:30px;margin-bottom:6px}
+.art .tag{font-size:14px;font-weight:500;color:var(--or);margin-bottom:12px}
+.art p{font-size:16px;margin:0 0 .8em}
+.ctrl{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+.nb{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 20px var(--hf);cursor:pointer;transition:all .2s}
+.nb:hover{background:var(--or);border-color:var(--or);color:#000}
+
+/* footer */
+footer{background:var(--or);color:#141414;padding:clamp(72px,12vw,140px) 0 32px;text-align:center}
+footer .big{font-size:clamp(56px,12vw,170px);font-weight:700;letter-spacing:-.045em;line-height:.9}
+footer .contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:36px 0 64px}
+footer .contact a{display:inline-flex;align-items:center;gap:10px;background:#141414;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:99px;transition:transform .2s;overflow-wrap:anywhere}
+footer .contact a:hover{transform:translateY(-2px)}
+footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;font-weight:500;border-top:2px solid #141414;padding-top:18px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
+.lb.open{display:flex}
+.lb img{max-height:92vh;max-width:96vw;object-fit:contain}
+
+/* reveal */
+.rv{opacity:1;transform:none;}.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inici">FESTHILARI<span>.</span></a>
+    <div class="links">
+      <a href="#associacio">Associació</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#edicions">Edicions</a>
+      <a href="#visio">Visió</a>
+      <a href="#artistes">Artistes</a>
+      <a href="#contacte">Contacte</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inici">
+  <div class="txt">
+    <h1>FESTHILARI</h1>
+    <div class="sub">Showcase</div>
+    <p class="meta">Presskit 2026 · Música, art lliure i cultura independent des de les Guilleries.</p>
+    <a class="cta" href="#edicions">Descobreix les edicions ↓</a>
+  </div>
+  <figure>
+    <img src="img/bosc.webp" alt="Festival Festhilari al bosc de la Font del Parc, amb gent entre els pins" width="1400" height="933" fetchpriority="high">
+    <figcaption>Font del Parc · Sant Hilari Sacalm</figcaption>
+  </figure>
+</header>
+
+<section id="associacio">
+  <div class="wrap split rv">
+    <div>
+      <div class="lbl">Antecedents</div>
+      <h2>L'Associació Festhilari</h2>
+    </div>
+    <div>
+      <p>L'<strong>Associació Festhilari</strong> és una entitat cultural sense ànim de lucre creada el 2018 per joves de Sant Hilari Sacalm per promoure la música, l'art lliure i la cultura independent a les Guilleries. El seu projecte principal és un festival anual a l'aire lliure a la Font del Parc, definit per un ambient lliure de discriminacions i respectuós amb la natura.</p>
+      <p>La seva oferta inclou música electrònica, sound system dub i reggae, concerts de diversos estils i tallers artístics, impulsant sempre el talent emergent. A més, l'entitat reforça el teixit social del municipi col·laborant estretament amb comerços locals, associacions i l'Ajuntament per dinamitzar el poble amb iniciatives de proximitat.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="facts rv">
+      <div><b>2018</b><span>Any de fundació de l'associació</span></div>
+      <div><b>2022</b><span>Neix el Festhilari Showcase</span></div>
+      <div><b>4–6 h</b><span>Durada de cada Club Show</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="values" aria-label="Valors">
+  <div class="wrap rv">
+    <ul>
+      <li>Música,</li><li>amistats,</li><li>diversitat,</li><li>art,</li><li>llibertat,</li><li>proximitat</li><li>i respecte</li>
+    </ul>
+  </div>
+</section>
+
+<section id="showcase">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>El Showcase</h2>
+      <div class="chips">
+        <span class="chip o">Reggae</span><span class="chip o">Dub</span><span class="chip">House</span><span class="chip">Techno</span><span class="chip">Electrònica d'avantguarda</span>
+      </div>
+    </div>
+    <div class="split rv">
+      <div>
+        <div class="lbl">Actualitat</div>
+        <p>El <strong>Festhilari Showcase</strong> neix directament de l'evolució i la consolidació del festival. Aquesta proposta va sorgir l'any 2022 fruit de les inquietuds de l'equip organitzador per expandir l'essència del projecte més enllà de la seva cita anual al bosc.</p>
+      </div>
+      <div>
+        <p>Concebut com un format més reduït i itinerant, el Showcase funciona com un aparador que mostra a petita escala la varietat d'estils musicals, artístics i l'esperit comunitari de l'acte original, apropant el talent emergent i els valors de l'associació a nous espais i públics de manera més directa.</p>
+        <p>El projecte es presenta com un <strong>Club Show de 4 a 6 hores</strong>, caracteritzat per una gran diversitat musical i artística. L'esdeveniment s'emmarca en un entorn lliure de discriminacions, on es fomenta el respecte i la creativitat.</p>
+        <p>La proposta musical inclou un recorregut que va des del <em>reggae</em> i el <em>dub</em> fins al <em>house</em> i <em>techno</em> amb una gran varietat d'estils d'electrònica, amb tocs més foscos i d'avantguarda.</p>
+        <p>La primera i la segona edició es van celebrar a la Jazz Cava de Vic, mentre que les dues següents han tingut lloc a Barcelona i a les comarques gironines.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="eds" id="edicions">
+  <div class="wrap">
+    <h2 class="rv">Edicions</h2>
+    <p class="intro rv">Les quatre edicions més rellevants del Showcase. Toca un cartell per ampliar-lo.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="panes"></div>
+  </div>
+</section>
+
+<section class="vision" id="visio">
+  <div class="wrap split rv">
+    <div>
+      <div class="lbl">Visió</div>
+      <h2>Créixer sense perdre l'essència</h2>
+    </div>
+    <div>
+      <p>A curt termini, l'Associació Festhilari vol continuar fent créixer el festival, generant noves sinergies i consolidant el projecte a través de noves col·laboracions i formats.</p>
+      <p>El Festhilari Showcase és una mostra del projecte i de la nostra capacitat d'adaptar-nos a diferents espais i formats, sense perdre la nostra essència: <strong>el respecte per l'entorn i les persones.</strong></p>
+      <p>En aquest document es recullen les quatre edicions més rellevants del festival, tot i que també se n'han fet d'altres en petit format al poble.</p>
+    </div>
+  </div>
+</section>
+
+<section class="artists" id="artistes">
+  <div class="wrap">
+    <h2 class="rv">Artistes</h2>
+    <div class="track" id="track" tabindex="0" aria-label="Artistes"></div>
+    <div class="ctrl">
+      <button class="nb" id="prev" aria-label="Anterior">←</button>
+      <button class="nb" id="next" aria-label="Següent">→</button>
+    </div>
+  </div>
+</section>
+
+<footer id="contacte">
+  <div class="wrap">
+    <div class="big rv">FESTHILARI</div>
+    <div class="contact">
+      <a href="mailto:festhilari.oficial@gmail.com">✉ festhilari.oficial@gmail.com</a>
+      <a href="https://www.instagram.com/festhilari/" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @festhilari</a>
+    </div>
+    <div class="base"><span>Presskit 2026</span><span>Associació Festhilari · Sant Hilari Sacalm</span></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imatge ampliada"><img alt=""></div>
+
+<script>
+{
+document.documentElement.classList.add("js");
+const eds=[
+ {n:'1&2',name:'Jazz Cava',city:'Vic',tab:'N.1 & 2 · Vic',
+  txt:'La primera i la segona edició es van celebrar a la Jazz Cava de Vic. El 19 de març de 2022 el Cava Club va acollir el Festhilari Showcase amb Lvstra, Khoré, Gigi i Sanju Amantis, i el 4 de març es va celebrar el primer aniversari amb Vil·mite (live), Hell N, Khoré i Lvstra.',
+  img:[['cava-1','Cartell Cava Club × Festhilari Showcase, 19 de març de 2022'],['cava-2','Cartell 1r aniversari Cava Club, 4 de març']]},
+ {n:'3',name:'Bus Terraza',city:'Barcelona',tab:'N.3 · Barcelona',
+  txt:'Festhilari to [BCN]: divendres 29 de setembre, de 17 a 23 h, a Bus Terraza (Parc del Fòrum). Line up: Sol, Hell N, Gigi, Khoré, Vil·mite (live) i Lvstra.',
+  img:[['bus-terraza-poster','Cartell Festhilari Showcase a Bus Terraza, Barcelona'],['bus-terraza-foto','Equip i artistes del Showcase a Bus Terraza']]},
+ {n:'4',name:'Sacre Bar',city:'Girona',tab:'N.4 · Girona',
+  txt:'El 14 de setembre de 2024, de 18 a 00 h, el Showcase va arribar al Sacre Bar de Girona amb Alexander Lvst, Sol, Hell N, Cora, Sanju i Gigi.',
+  img:[['sacre-poster','Cartell Festhilari Showcase al Sacre Bar, Girona, 14.09.24']]}
+];
+const arts=[
+ {name:'Gigi & Sanjone',tag:'Fundadors · House / Reggae & dub',img:'gigi-sanjone',
+  p:['Gigi i Sanjone són dos dels pilars fonamentals del Showcase i de l’Associació Festhilari. Com a fundadors del projecte, aporten dues visions musicals que es complementen a la perfecció.','Sanjone ens porta una selecció de reggae i dub, i també forma part d’Amantis Sound System, des d’on impulsen la cultura del sound system arreu del país.','Gigi, amb una selecció de house tant en digital com en vinil, ofereix sessions enèrgiques i plenes d’influències musicals diverses.']},
+ {name:'Hell N',tag:'Dark wave · Synthwave · Techno · EBM',img:'hell-n',
+  p:['Hell N és una DJ gaditana establerta a Barcelona. Iniciada en l’escena electrònica sevillana, el seu projecte personal neix a la ciutat comtal. Durant els darrers anys ha estat en contacte amb l’escena underground, alimentant la seva proposta musical amb influències de dark wave, synthwave, techno i EBM.']},
+ {name:'Lastra',tag:'Sense fórmules fixes',img:'lastra',
+  p:['Lastra és un apassionat de la música que, sota aquest aka, busca mostrar-se tal com és. Sense lligams ni fórmules fixes, explora les sonoritats que l’apassionen en cada moment concret, convertint cada sessió en un reflex genuí del seu viatge interior.']},
+ {name:'Cora',tag:'Techno hipnòtic · abans Khoré',img:'cora',
+  p:['Apassionada de l’escena, Cora (abans Khoré) reapareix de tant en tant rere els plats per experimentar amb sons que, tot i evolucionar cap a diferents subgèneres del techno, sempre mantenen l’essència hipnòtica que l’ha acompanyat en les seves incursions a la cabina. Sense xarxes actives, prefereix compartir el vincle amb la música directament sobre la pista.']}
+];
+
+const tabs=document.getElementById('tabs'),panes=document.getElementById('panes');
+tabs.innerHTML=eds.map((e,i)=>`<button role="tab" id="t${i}" aria-controls="p${i}" aria-selected="${i==0}" tabindex="${i?-1:0}">${e.tab}</button>`).join('');
+panes.innerHTML=eds.map((e,i)=>`<div class="ed" role="tabpanel" id="p${i}" aria-labelledby="t${i}" ${i?'hidden':''}>
+ <div class="info"><div class="n">N.${e.n}</div><h3>${e.name}</h3><div class="city">${e.city}</div><p>${e.txt}</p></div>
+ <div class="pics">${e.img.map(([s,a])=>`<img src="img/${s}.webp" alt="${a}" loading="lazy">`).join('')}</div></div>`).join('');
+const bts=[...tabs.children];
+function sel(i){bts.forEach((b,j)=>{b.setAttribute('aria-selected',i==j);b.tabIndex=i==j?0:-1;const p=document.getElementById('p'+j);p.hidden=i!=j;p.classList.toggle('in',i==j)})}
+bts.forEach((b,i)=>{b.onclick=()=>sel(i);b.onkeydown=e=>{const d=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(d){const k=(i+d+bts.length)%bts.length;sel(k);bts[k].focus()}}});
+
+const track=document.getElementById('track');
+track.innerHTML=arts.map(a=>`<article class="art"><div class="ph"><img src="img/${a.img}.webp" alt="${a.name}" loading="lazy"></div><div class="bd"><h3>${a.name}</h3><div class="tag">${a.tag}</div>${a.p.map(x=>`<p>${x}</p>`).join('')}</div></article>`).join('');
+const step=d=>{const c=track.children[0];track.scrollBy({left:d*(c.offsetWidth+18),behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+track.onkeydown=e=>{if(e.key=='ArrowRight'){e.preventDefault();step(1)}if(e.key=='ArrowLeft'){e.preventDefault();step(-1)}};
+
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+panes.onclick=e=>{if(e.target.tagName=='IMG'){lbi.src=e.target.src;lbi.alt=e.target.alt;lb.classList.add('open')}};
+lb.onclick=()=>lb.classList.remove('open');
+document.addEventListener('keydown',e=>{if(e.key=='Escape')lb.classList.remove('open')});
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vis');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const navl=[...document.querySelectorAll('nav .links a')];
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)navl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+navl.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)so.observe(s)});
+}
+</script>
+</body>
+</html>
